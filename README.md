@@ -151,10 +151,10 @@ Bells University of Technology | 2020
 
 ## 📊 GitHub Statistics
 
-<p align="center">
+<!-- <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=deevictor1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Victor's GitHub Statistics">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deevictor1&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages">
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=deevictor1&theme=tokyonight&hide_border=true" alt="GitHub Streak">
