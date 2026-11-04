@@ -1,4 +1,7 @@
 <!-- HEADER -->
+<p align="center">
+  <img src="github-banner.png" alt="Victor Dada | Full-Stack Software Engineer and AI Engineer" width="100%">
+</p>
 
 <h1 align="center">Hi, I'm Victor Dada 👋</h1>
 
